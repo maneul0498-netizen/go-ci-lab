@@ -8,7 +8,7 @@ import (
 
 func TestSaludar(t *testing.T) {
 	result := saludo.Saludar("Mariela")
-	if result == "Hola Mariela" {
+	if result != "Hola Mariela" {
 		t.Errorf("Esperaba 'Hola Mariela', obtuve '%s'", result)
 	}
 }
